@@ -37,6 +37,6 @@ int main() {
     string pass;
     cout << "Create a password: ";
     cin >> pass;
-    cout << (regex_search(pass, regex("(^|[^7])777([^7]|$)")) ? "Good" : "Bad") << " password.\n";
+    cout << (regex_search(pass, regex("(^|[^7])777([^7]|$)")) ? "Good" : "Bad") << " pass.\n";
     return 0;
 }
